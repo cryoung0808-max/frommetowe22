@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//From Me to We//Course Prototype//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:demo-election-20261208@frommetowe.example
+DTSTAMP:20261207T000000Z
+DTSTART:20261208T000000Z
+DTEND:20261208T080000Z
+SUMMARY:Election Day (DEMO)
+DESCRIPTION:Course prototype only. Illustrative date and time (8 AM to 4 PM Taiwan time). Not an official election notice.
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
